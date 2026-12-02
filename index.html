@@ -19,29 +19,33 @@
 <body>
 <main><div class="card">
 <h1>Marmaray Cepte – Gizlilik Politikası</h1>
-<p>Son güncelleme: 26 Kasım 2026</p>
+<p>Son güncelleme: 2 Aralık 2026 · 1.0.10 sürümü için</p>
 <p>Marmaray Cepte ("uygulama"), Marmaray sefer saatlerini ve istasyon bilgilerini gösteren bağımsız bir uygulamadır. TCDD, TCDD Taşımacılık veya Ulaştırma ve Altyapı Bakanlığı ile bağlantısı yoktur ve onların resmi uygulaması değildir. Bu politika, uygulamanın hangi bilgileri nasıl kullandığını açıklar.</p>
 <h2>1. Toplanan bilgiler</h2>
-<p>Uygulama hiçbir kişisel bilgini bir sunucuya göndermez, saklamaz veya üçüncü kişilerle paylaşmaz. Hesap oluşturman gerekmez. Uygulamada reklam, analiz (analytics) veya çökme raporlama aracı yoktur.</p>
+<p>Hesap oluşturman gerekmez. Uygulamada reklam, analiz (analytics) veya çökme raporlama aracı yoktur. Tercihlerin ve GPS koordinatların cihazında işlenir. İsteğe bağlı gecikme bildirimi gönderirsen aşağıda açıklanan istasyon ve saat bilgileri geliştiriciye iletilir.</p>
 <h2>2. Konum</h2>
 <p>İzin verirsen uygulama telefonunun kesin veya yaklaşık konumunu kullanır. Konum yalnızca telefonunda, şu amaçlarla işlenir: en yakın Marmaray istasyonunu bulmak; istasyona mesafeni ve yürüme süreni hesaplamak; istasyonda ya da trende olup olmadığını anlamak. Uygulama açıkken ve sen onu aşağı aldığında (bildirim çubuğunda "konum güncelleniyor" bildirimi görünürken) konum güncellenebilir; uygulamayı kapatınca konum kullanımı durur. Konumun hiçbir zaman telefonundan dışarı gönderilmez, kaydedilmez ve kimseyle paylaşılmaz. Konum iznini istediğin zaman telefon ayarlarından kapatabilirsin; uygulama istasyonu elle seçerek kullanılmaya devam eder.</p>
 <h2>3. Telefonunda saklanan bilgiler</h2>
 <p>Favori istasyonların, seçtiğin istasyon ve yön, hatırlatıcıların, başlattığın yolculukların kısa geçmişi (her gün bindiğin treni önermek için) ve tema tercihin yalnızca telefonunda saklanır. Bu bilgileri uygulamanın verilerini temizleyerek ya da uygulamayı silerek tamamen silebilirsin.</p>
+<h2>Gecikme bildirimleri</h2>
+<p>“Tren geldi”, “Bu trene bindim” ve “Şu an buradayım” işlemleri istasyon, yön, kısa sefer bilgisi, tarife saati, gözlem saati ve işlem türünden oluşan kayıtlar üretir. Telefonda en fazla 200 kayıt tutulur; yeni kayıt eklenirken 30 günden eski kayıtlar temizlenir. Bu kayıtlar kendiliğinden gönderilmez.</p>
+<p>“Gecikme bildir” ekranında kayıtları inceleyip “Kayıtları gönder” düğmesine bastığında bu bilgiler, uygulama ve tarife sürümüyle birlikte HTTPS üzerinden Google Apps Script hizmetine gönderilir; hizmet bunları taskinekiz@msn.com adresine e-posta olarak iletir. İstasyon ve saat, yolculuk yaptığın yer ve zamanı gösterebilir. GPS koordinatı, ad, e-posta adresi veya cihaz kimliği rapora eklenmez. Google, bağlantının IP adresini hizmetin işletilmesi kapsamında işleyebilir. Gönderim isteğe bağlıdır; uygulamayı rapor göndermeden kullanabilirsin.</p>
+<p>Raporlar sefer saatlerini incelemek ve iyileştirmek için kullanılır. Servis tekrar gönderimi önlemek amacıyla kayıt grubunun geri çevrilemeyen özetini 31 gün tutar. Raporun kendisi geliştiricinin e-posta kutusunda inceleme için saklanır; reklam veya kullanıcı profili oluşturmak için kullanılmaz. Bir raporun silinmesini istemek için istasyon ve gözlem tarih/saatini belirterek taskinekiz@msn.com adresine yazabilirsin. Başarısız gönderimde kayıtlar telefonunda kalır; başarılı gönderim e-postanın okunmuş olduğu anlamına gelmez.</p>
 <h2>4. Bildirimler ve alarmlar</h2>
 <p>Varış alarmı, hatırlatıcılar ve son tren uyarısı telefonunun kendi bildirim sistemiyle cihaz üzerinde zamanlanır; bunun için bir sunucu kullanılmaz.</p>
 <h2>5. Sefer saatleri</h2>
-<p>Saatler TCDD Taşımacılık'ın yayımladığı tarifeden hesaplanan tahminlerdir. Uygulama gerçek zamanlı tren konumu almaz. Yeni tarife yayımlandığında uygulama, güncel saatleri içeren dosyayı GitHub Pages üzerindeki bu sitenden (krallkan.github.io) indirir. Bu indirmede senin hakkında hiçbir bilgi gönderilmez; GitHub, her web sitesinde olduğu gibi isteğin IP adresini teknik olarak kısa süre kaydedebilir. İnternet yoksa uygulama içindeki saatlerle çalışmaya devam eder.</p>
-<p><strong>Gecikme bildirimi:</strong> "Tren geldi", "Bu trene bindim" veya "Şu an buradayım" dediğinde, o trenin istasyonu, yönü, tarife saati ve gerçek saati yalnızca telefonunda en fazla 30 gün saklanır. Bu kayıtlar kendiliğinden hiçbir yere gönderilmez. "Gecikme bildir"e basarsan e-posta uygulamanda hazır bir e-posta açılır; göndermeye sen karar verirsin. Gönderdiğin e-posta yalnızca sefer saatlerini düzeltmek için kullanılır ve üçüncü kişilerle paylaşılmaz.</p>
+<p>Saatler TCDD Taşımacılık'ın yayımladığı tarifeden hesaplanan tahminlerdir. Uygulama gerçek zamanlı tren konumu almaz.</p>
 <h2>6. Üçüncü taraf hizmetler</h2>
+<p>İsteğe bağlı raporlarda Google Apps Script ve e-posta hizmeti kullanılır. Bu işlemlerde <a href="https://policies.google.com/privacy">Google gizlilik politikası</a> da geçerlidir. Plus satın alımları Google Play üzerinden işlenir; uygulama ödeme kartı bilgilerine erişmez. Güncel tarife dosyası krallkan.github.io üzerinden indirilebilir; hizmet sağlayıcı bağlantı IP adresini teknik kayıtlarında işleyebilir.</p>
 <p>"Yol tarifi" ve "Haritada aç" düğmeleri Google Haritalar uygulamasını açar; bu durumda Google'ın gizlilik politikası geçerlidir. "Saatler" bağlantıları ilgili kurumun (Metro İstanbul, Şehir Hatları, İDO, TCDD Taşımacılık, İETT) web sitesini açar.</p>
-<p><b>Marmaray Cepte Plus aboneliği:</b> İsteğe bağlı Plus aboneliği Google Play Faturalandırma üzerinden satın alınır. Ödeme bilgilerin ve satın alma işlemi tamamen Google tarafından işlenir; uygulama ödeme bilgilerini görmez ve saklamaz. Uygulama yalnızca Google Play'den aboneliğinin etkin olup olmadığını sorgular ve bu bilgiyi telefonunda saklar. Aboneliğini Google Play → Ödemeler ve abonelikler bölümünden istediğin zaman iptal edebilirsin. Bu işlemlerde Google'ın gizlilik politikası geçerlidir.</p>
-<h2>7. KVKK ve kişisel veri hakların</h2>
-<p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve Avrupa Birliği Genel Veri Koruma Tüzüğü (GDPR) açısından: uygulama, geliştiricinin erişebileceği hiçbir sunucuya kişisel veri göndermez; konum ve tercihler yalnızca senin telefonunda işlenir ve geliştirici bu verileri göremez. Destek için e-posta gönderirsen e-posta adresin ve mesajın yalnızca sana yanıt vermek için kullanılır, üçüncü kişilerle paylaşılmaz ve yanıtlandıktan sonra makul süre içinde silinir. KVKK'nın 11. maddesindeki haklarınla (bilgi talep etme, düzeltme, silme vb.) ilgili başvurularını aşağıdaki e-posta adresine iletebilirsin. Veri sorumlusu: Taşkın Ekiz (bireysel geliştirici).</p>
-<h2>8. Çocuklar</h2>
+<h2>Kişisel veri başvuruları</h2>
+<p>Veri sorumlusu Taşkın Ekiz'dir (bireysel geliştirici). Veriler hakkında bilgi, düzeltme ve silme taleplerini taskinekiz@msn.com adresine gönderebilirsin. Raporlarda hesap veya cihaz kimliği tutulmadığından ilgili raporu bulabilmek için istasyon ve gözlem tarih/saatini belirtmelisin. Destek için gönderdiğin e-posta adresi ve mesajı yalnızca talebini yanıtlamak için kullanılır.</p>
+<p>Plus aboneliğinin etkinliği Google Play'den sorgulanıp telefonunda saklanır. Aboneliğini Google Play → Ödemeler ve abonelikler bölümünden iptal edebilirsin. 1.0.9 ve önceki sürümlerde gecikme bildirimi, kullanıcının kendi e-posta uygulamasında hazırlanan mesajı göndermesiyle yapılır; doğrudan servis gönderimi 1.0.10 ile başlar.</p>
+<h2>7. Çocuklar</h2>
 <p>Uygulama 13 yaşından küçük çocuklara yönelik değildir ve onlardan bilerek bilgi toplamaz.</p>
-<h2>9. Değişiklikler</h2>
+<h2>8. Değişiklikler</h2>
 <p>Bu politika güncellenirse yeni sürüm bu sayfada yayınlanır.</p>
-<h2>10. İletişim</h2>
+<h2>9. İletişim</h2>
 <p>Sorularını taskinekiz@msn.com adresine gönderebilirsin.</p>
 </div></main>
 </body>
